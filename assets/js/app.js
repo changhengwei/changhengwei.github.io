@@ -436,13 +436,22 @@
     }).join("");
 
     /* Bento gallery. The array order picks the slot for each photo. */
-    var POS = ["center 30%", "center 30%", "center 35%", "center 45%"];
-    var shots = (e.images && e.images.length) ? e.images.map(function (src, i) {
-      var alt = (e.imageAlts && e.imageAlts[i]) || e.title;
-      return '<figure class="b-' + (i + 1) + '">' +
-        '<img src="' + src + '" alt="' + alt + '" loading="lazy" style="object-position:' + (POS[i] || "center") + '">' +
-      '</figure>';
-    }).join("") : '';
+    /* Most events use the default crop; a data file can override it. */
+    var POS = e.imagePositions || ["center 30%", "center 30%", "center 35%", "center 45%"];
+    var shots = '';
+    if (e.images && e.images.length) {
+      shots = e.images.map(function (src, i) {
+        var alt = (e.imageAlts && e.imageAlts[i]) || e.title;
+        return '<figure class="b-' + (i + 1) + '">' +
+          '<img src="' + src + '" alt="' + alt + '" loading="lazy" style="object-position:' + (POS[i] || "center") + '">' +
+        '</figure>';
+      }).join("");
+    } else if (e.bentoEmpty) {
+      /* Same four slots and sizes, left blank until photos exist. */
+      shots = [1, 2, 3, 4].map(function (i) {
+        return '<figure class="b-' + i + '"></figure>';
+      }).join("");
+    }
 
     /* Reflection: one article, paragraph breaks only. */
     var reflection = (e.reflection || []).map(function (para) {

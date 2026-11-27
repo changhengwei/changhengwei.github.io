@@ -54,6 +54,59 @@ window.EVENTS = [
     /* The detail page does not render these video fields. */
     video: "",
     videoNote: "Video link coming soon"
+  },
+  {
+    id: "ortech-case-study",
+    title: "Case Study: ORTECH",
+    type: "Industrial Talk",
+    date: "Tuesday, 24 November 2026",
+    time: "10.15 am",
+    location: "DK7, Block N24",
+    presenter: "Muhammad Haziq",
+    presenterRole: "Manager, Analytics Engineering, ORTECH",
+
+    cover: "assets/img/events/ortech-poster.webp",
+    poster: "assets/img/events/ortech-poster.webp",
+
+    /* Shown on the homepage card. */
+    summary: "Analytics engineering sits between raw platform data and the numbers a business trusts. Muhammad Haziq from ORTECH walks through a case study on data lakehouses, metric drift and the checks that keep dashboards honest.",
+
+    /* Shown on the detail page. */
+    description: "An industrial talk at UTM Skudai on how ORTECH turns raw platform data into reporting that teams can rely on. Muhammad Haziq looks at analytics engineering in practice: transformation workflows, version control and automated testing before data reaches a dashboard.",
+
+    /* Five paragraphs, copied from the reflection write-up. */
+    reflection: [
+      "Attending the industrial talk by Muhammad Haziq, Manager of Analytics Engineering at ORTECH, provided valuable real-world insights into bridging raw data platform engineering with downstream business intelligence and enterprise governance. I synthesised these industry practices into a structured analysis to evaluate how analytics engineering principles apply to modern data lakehouses, metric standardization, and institutional data reliability.",
+      "Throughout this learning activity, I applied key data engineering concepts, specifically examining how software engineering disciplines—such as version control, modular modeling, automated testing, and CI/CD pipelines—are integrated into analytical transformation layers to eliminate metric drift and manual spreadsheet dependency.",
+      "The primary challenge was translating abstract business logic into deterministic, audit-ready data models while maintaining pipeline performance across evolving source systems. I addressed this by evaluating ORTECH’s case study approach, which leverages controlled transformation workflows, starburst query execution, and automated testing to ensure data quality before consumption by BI dashboards or machine learning models.",
+      "This experience directly demonstrates Course Learning Outcomes (CLOs) focused on evaluating enterprise analytics architectures, mastering robust data transformation practices, and applying data governance standards to real-world industrial scenarios.",
+      "Moving forward, I aim to investigate advanced dbt transformation workflows, automated data lineage tracking tools, and continuous integration practices to build resilient, decision-ready data infrastructure in my future projects."
+    ],
+
+    /* Four photos from the talk, in bento slot order. The first is the big
+       2x2 slot; the last is the wide one. Left/top crops keep slide text. */
+    images: [
+      "assets/img/events/ortech-01.webp",
+      "assets/img/events/ortech-02.webp",
+      "assets/img/events/ortech-03.webp",
+      "assets/img/events/ortech-04.webp"
+    ],
+    imageAlts: [
+      "Laptop screen showing the ORTECH slide: one project, eight major stages",
+      "ORTECH slide: from business problems to data solutions",
+      "ORTECH slide: Project RETAIL360, from manual reporting to better decisions",
+      "ORTECH planning slide: 12 weeks, one solution, your execution plan"
+    ],
+    imagePositions: [
+      "center center",
+      "left center",
+      "left center",
+      "center 12%"
+    ],
+    bentoEmpty: false,
+
+    video: "",
+    videoNote: "Video link coming soon"
   }
 
   /* Template: copy this into the array and fill it in:
